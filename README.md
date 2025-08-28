@@ -1,21 +1,29 @@
 # beta_worker_parser
 
-A modern implementation focusing on simplicity and performance.
+[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)]()
 
-## Quick Start
+Introduces new API endpoints
+
+## Installation
 
 ```bash
+git clone https://github.com/user/beta_worker_parser.git
+cd beta_worker_parser
 pip install -r requirements.txt
-python main.py
 ```
 
-## Features
+## Usage
 
-- Clean architecture
-- Comprehensive testing
-- Well documented
+```python
+from beta_worker_parser import main
+main.run()
+```
+
+## Contributing
+
+Pull requests are welcome. For major changes, please open an issue first.
 
 ## License
 
-MIT
-# Patch 1759779871 - Fixes timeout errors in API calls
+[MIT](LICENSE)
